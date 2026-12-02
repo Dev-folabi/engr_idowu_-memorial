@@ -1,0 +1,186 @@
+/* =========================================================
+   V2 — "DAWN"
+   The candle is lit in the night; the site opens into morning.
+   Light paper backgrounds and the invitation's flowing blue waves,
+   with deep royal-blue "night islands" kept for the moments
+   that need candlelight: his words, the constellation, the vigil,
+   the foundation and the footer.
+   ========================================================= */
+body.dawn{
+  --mote:31,79,214; --mote-warm:255,170,60;
+  color:#25356b;
+  background:#f6faff;
+}
+body.dawn::before{
+  background:
+    radial-gradient(1000px 600px at 85% -5%, rgba(105,195,255,.30), transparent 60%),
+    radial-gradient(800px 600px at -10% 40%, rgba(31,79,214,.08), transparent 60%),
+    linear-gradient(180deg,#fbfdff 0%,#eef6ff 50%,#f7fbff 100%);
+}
+html:has(body.dawn){background:#f6faff}
+body.dawn .grain{opacity:.035}
+body.dawn .cursor-glow{mix-blend-mode:multiply;background:radial-gradient(circle, rgba(105,195,255,.18) 0%, rgba(105,195,255,.06) 35%, transparent 70%)}
+
+/* light regions: flip the text tokens */
+body.dawn main, body.dawn .nav{
+  --white:#0a1440; --mist:#25356b; --sky-2:#3a5bb8; --sky:#1f4fd6;
+  --line:rgba(31,79,214,.16); --glass:#ffffff;
+}
+/* night islands: restore the original light-on-blue tokens */
+body.dawn .voice, body.dawn .constellation, body.dawn .value-panel, body.dawn .vigil,
+body.dawn .found-card, body.dawn .mv .vision, body.dawn footer, body.dawn .modal, body.dawn .threshold, body.dawn .dawn-island{
+  --white:#ffffff; --mist:#e6f3ff; --sky-2:#a9dcff; --sky:#69c3ff;
+  --line:rgba(169,220,255,.22); --glass:rgba(255,255,255,.08);
+  color:#e6f3ff;
+}
+
+/* invitation waves */
+body.dawn .hero::before, body.dawn .page-hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.9;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='120' viewBox='0 0 240 120'%3E%3Cpath d='M0 30 C 40 0, 80 60, 120 30 S 200 0, 240 30' fill='none' stroke='%23d3e9ff' stroke-width='14'/%3E%3Cpath d='M0 90 C 40 60, 80 120, 120 90 S 200 60, 240 90' fill='none' stroke='%23b9dcff' stroke-width='9'/%3E%3C/svg%3E");
+  background-size:240px 120px;
+  -webkit-mask:linear-gradient(180deg,#000 0%,rgba(0,0,0,.25) 40%,transparent 75%);mask:linear-gradient(180deg,#000 0%,rgba(0,0,0,.25) 40%,transparent 75%);
+}
+body.dawn .page-hero{isolation:isolate}
+body.dawn .hero{isolation:isolate}
+
+/* nav */
+body.dawn .nav.scrolled{background:rgba(255,255,255,.82);border-color:rgba(31,79,214,.12);box-shadow:0 10px 30px rgba(31,79,214,.08)}
+body.dawn .nav-links{background:rgba(255,255,255,.7);border-color:rgba(31,79,214,.14)}
+body.dawn .nav-links a{color:#3a5bb8}
+body.dawn .nav-links a:hover{color:#0a1440}
+body.dawn .nav-links a.active{color:#fff;background:linear-gradient(180deg,var(--royal-2),var(--royal));box-shadow:0 8px 22px rgba(31,79,214,.35)}
+body.dawn .icon-btn{background:#fff;border-color:rgba(31,79,214,.16);color:#0a1440}
+body.dawn .icon-btn:hover{background:#eef5ff}
+body.dawn .candle-pill{background:#fff8ea;border-color:#f3d9a8;color:#5a3a00}
+body.dawn .candle-pill:hover{background:#fff1d4}
+@media (max-width:980px){body.dawn .nav-links{background:rgba(255,255,255,.97)}}
+
+/* type */
+body.dawn .eyebrow{color:var(--royal)}
+body.dawn .prose p{color:#3a4a7a}
+body.dawn .prose p strong{color:#0a1440}
+body.dawn .glow-text{background:linear-gradient(180deg,#2d66f0 0%,#1f4fd6 55%,#0b1d63 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+body.dawn .split-chars.glow-text{background:none;color:var(--royal);text-shadow:none}
+body.dawn .hero-name .title{color:var(--royal-2)}
+body.dawn .lede{color:#2f4fa8}
+body.dawn .btn-ghost{background:#fff;border-color:rgba(31,79,214,.2);color:#0a1440;box-shadow:0 6px 18px rgba(31,79,214,.08)}
+body.dawn .btn-ghost:hover{background:#eef5ff}
+body.dawn main .btn-light{background:linear-gradient(180deg,var(--royal-2),var(--royal));color:#fff;box-shadow:0 12px 30px rgba(31,79,214,.32)}
+body.dawn .vigil .btn-light, body.dawn .modal .btn-light{background:linear-gradient(180deg,#fff,#d7ecff);color:var(--ink)}
+
+/* hero */
+body.dawn .virtue{background:#fff;color:#0a1440;box-shadow:0 6px 18px rgba(31,79,214,.08)}
+body.dawn .arch{box-shadow:0 0 0 1px rgba(31,79,214,.15), 0 0 0 12px rgba(105,195,255,.18), 0 30px 80px rgba(31,79,214,.28)}
+body.dawn .ring{border-color:rgba(31,79,214,.25)}
+body.dawn .ring.r2{border-color:rgba(31,79,214,.14)}
+body.dawn .rays{background:conic-gradient(from 0deg, transparent 0 8deg, rgba(105,195,255,.22) 8deg 10deg, transparent 10deg 30deg, rgba(31,79,214,.08) 30deg 31deg, transparent 31deg 60deg)}
+body.dawn .portal-caption{background:#fff;color:#1f4fd6;border-color:rgba(31,79,214,.16);box-shadow:0 10px 30px rgba(31,79,214,.15)}
+body.dawn .scroll-cue{color:#3a5bb8}
+body.dawn .page-hero .face{box-shadow:0 0 0 4px #fff,0 0 0 6px rgba(31,79,214,.2),0 20px 40px rgba(31,79,214,.25)}
+
+/* cards on light */
+body.dawn .stat, body.dawn .stop .card, body.dawn .pillar, body.dawn .lamp, body.dawn .tcard, body.dawn .tf{
+  background:#fff;border-color:rgba(31,79,214,.12);box-shadow:0 14px 40px rgba(31,79,214,.08)}
+body.dawn .stop .card{opacity:.55}
+body.dawn .stop.lit .card{opacity:1;border-color:rgba(31,79,214,.28)}
+body.dawn .stop p, body.dawn .pillar p, body.dawn .door p{color:#3a4a7a}
+body.dawn .journey .wire{background:rgba(31,79,214,.12)}
+body.dawn .journey .wire i{background:linear-gradient(#69c3ff,#1f4fd6);box-shadow:0 0 12px rgba(31,79,214,.45)}
+body.dawn .journey .wire i::after{background:#1f4fd6;box-shadow:0 0 0 5px rgba(105,195,255,.35),0 0 24px #69c3ff}
+body.dawn .stop .node{background:#fff;border-color:rgba(31,79,214,.3)}
+body.dawn .stop.lit .node{background:#1f4fd6;border-color:#1f4fd6;box-shadow:0 0 0 6px rgba(105,195,255,.3),0 0 20px rgba(31,79,214,.5)}
+body.dawn .pillar{background:linear-gradient(180deg,#fff,#f0f7ff)}
+
+body.dawn .door{background:linear-gradient(180deg,#ffffff,#eaf4ff);border-color:rgba(31,79,214,.14);box-shadow:0 20px 50px rgba(31,79,214,.1)}
+body.dawn .door::before{background:radial-gradient(400px 260px at var(--mx,50%) var(--my,0%), rgba(105,195,255,.35), transparent 65%)}
+body.dawn .door:hover{border-color:rgba(31,79,214,.35);box-shadow:0 30px 70px rgba(31,79,214,.18)}
+body.dawn .door .glyph{color:var(--royal)}
+body.dawn .door .go i{background:#e6f1ff}
+body.dawn .door:hover .go i{background:var(--royal);color:#fff}
+
+body.dawn .dawn-card{box-shadow:0 30px 80px rgba(31,79,214,.15);border:1px solid rgba(31,79,214,.12)}
+body.dawn .dawn{background:linear-gradient(180deg,transparent,rgba(105,195,255,.18))}
+
+/* life */
+body.dawn .frame-stack .f{box-shadow:0 26px 60px rgba(31,79,214,.22)}
+body.dawn .bene{color:var(--royal)}
+body.dawn .roles span{background:#fff;color:#1f4fd6;border-color:rgba(31,79,214,.16)}
+body.dawn .lamp .bulb{background:#eaf3ff}
+body.dawn .lamp .bulb svg{color:var(--royal)}
+body.dawn .lamp strong{color:#3a5bb8}
+body.dawn .lamp:hover{background:#f3f8ff}
+body.dawn .lamp.on{background:linear-gradient(90deg,#1f4fd6,#2d66f0);border-color:#1f4fd6;box-shadow:0 14px 34px rgba(31,79,214,.3)}
+body.dawn .lamp.on strong{color:#fff}
+body.dawn .lamp.on .bulb{background:#fff;box-shadow:0 0 20px rgba(255,255,255,.7)}
+body.dawn .value-panel{background:radial-gradient(500px 300px at 80% 0%, rgba(105,195,255,.35), transparent 70%), linear-gradient(160deg,#1d4ab4,#0f2b80);border-color:transparent;box-shadow:0 30px 70px rgba(31,79,214,.25)}
+body.dawn .thing .fc{background:linear-gradient(180deg,#fff,#eef6ff);border-color:rgba(31,79,214,.14);box-shadow:0 12px 30px rgba(31,79,214,.08)}
+body.dawn .thing .fc h5{color:#0a1440}
+body.dawn .thing .fc svg{color:var(--royal)}
+body.dawn .thing .bc{background:linear-gradient(160deg,#1f4fd6,#0f2b80);color:#fff}
+body.dawn .thing .bc span{color:#a9dcff}
+body.dawn .moment{box-shadow:0 26px 50px rgba(31,79,214,.2)}
+body.dawn .vigil{background:radial-gradient(700px 400px at 50% 70%, rgba(255,210,122,.14), transparent 70%), linear-gradient(180deg,#163a9c,#0c2266);border-radius:48px 48px 0 0;margin-top:40px}
+body.dawn .vigil .glow-text{background:linear-gradient(180deg,#fff 0%,#cfe9ff 60%,#8fd0ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* home voice band */
+body.dawn .voice{background:linear-gradient(160deg,#1d4ab4 0%,#12318c 100%);margin:40px 0}
+body.dawn .voice::before{background:radial-gradient(600px 300px at 50% 50%, rgba(105,195,255,.3), transparent 70%)}
+body.dawn .voice .eyebrow{color:#69c3ff}
+
+/* tributes */
+body.dawn .relations span{background:#fff;color:#0a1440;box-shadow:0 6px 16px rgba(31,79,214,.08)}
+body.dawn .constellation{background:radial-gradient(500px 260px at 50% 50%, rgba(105,195,255,.3), transparent 70%), linear-gradient(160deg,#173a9c,#0c2266);border:0;box-shadow:0 30px 70px rgba(31,79,214,.25)}
+body.dawn .const-legend{color:#3a5bb8}
+body.dawn .const-legend i{box-shadow:0 0 0 1.5px #1f4fd6}
+body.dawn .trib-bar{background:rgba(255,255,255,.9);border-color:rgba(31,79,214,.14);box-shadow:0 12px 30px rgba(31,79,214,.1)}
+body.dawn .chip{color:#3a5bb8}
+body.dawn .chip:hover{color:#0a1440;background:#eef5ff}
+body.dawn .chip.on{background:linear-gradient(180deg,var(--royal-2),var(--royal));color:#fff}
+body.dawn .search input{background:#f3f8ff;color:#0a1440;border-color:rgba(31,79,214,.16)}
+body.dawn .search input::placeholder{color:#6d82bd}
+body.dawn .search svg{color:#3a5bb8}
+body.dawn .chapter-head h3{color:#0a1440}
+body.dawn .chapter-head .roman{color:var(--royal);opacity:.4}
+body.dawn .chapter-head p{color:#3a5bb8}
+body.dawn .subgroup{color:var(--royal)}
+body.dawn .tcard::before{color:rgba(31,79,214,.08)}
+body.dawn .tcard:hover{background:#fff;border-color:rgba(31,79,214,.35);box-shadow:0 26px 60px rgba(31,79,214,.16)}
+body.dawn .tcard .tt{color:var(--royal)}
+body.dawn .tcard .ex{color:#1d2a5c}
+body.dawn .who b{color:#0a1440}
+body.dawn .who span{color:#3a5bb8}
+body.dawn .who .avatar{color:#fff}
+body.dawn .who .read{color:var(--royal)}
+body.dawn .empty-state{background:#fff;border-color:rgba(31,79,214,.25)}
+body.dawn .empty-state p{color:#1d2a5c}
+body.dawn .share{background:linear-gradient(180deg,transparent,rgba(105,195,255,.16) 30%,rgba(105,195,255,.16) 70%,transparent)}
+body.dawn .form-card{box-shadow:0 30px 80px rgba(31,79,214,.18);border:1px solid rgba(31,79,214,.1);background:#fff}
+
+/* legacy */
+body.dawn .seed svg{stroke:#1f4fd6}
+body.dawn .seed svg path{stroke:#1f4fd6}
+body.dawn .seed .glow{background:radial-gradient(circle,rgba(105,195,255,.45),transparent 65%)}
+body.dawn .found-card{background:radial-gradient(700px 360px at 50% 0%, rgba(105,195,255,.4), transparent 70%), linear-gradient(180deg,#1d4ab4,#0f2b80);border:0;box-shadow:0 30px 80px rgba(31,79,214,.25)}
+body.dawn .mv .mission{border:1px solid rgba(31,79,214,.12);box-shadow:0 20px 50px rgba(31,79,214,.1)}
+body.dawn .mv .vision{box-shadow:0 20px 50px rgba(31,79,214,.25)}
+body.dawn .motion-path::before{background:repeating-linear-gradient(90deg,rgba(31,79,214,.3) 0 8px,transparent 8px 16px)}
+@media (max-width:820px){body.dawn .motion-path::before{background:repeating-linear-gradient(180deg,rgba(31,79,214,.3) 0 8px,transparent 8px 16px)}}
+body.dawn .mstep .dot{background:#fff;border-color:rgba(31,79,214,.25);color:var(--royal)}
+body.dawn .mstep.now .dot{background:var(--royal);color:#fff;border-color:var(--royal);box-shadow:0 0 0 8px rgba(105,195,255,.3),0 0 30px rgba(31,79,214,.4)}
+body.dawn .mstep b{color:#0a1440}
+body.dawn .mstep span{color:#3a5bb8}
+body.dawn .mstep.now span{color:var(--royal)}
+body.dawn .soon{color:#fff;background:linear-gradient(90deg,#1f4fd6,#69c3ff,#1f4fd6);background-size:200% 100%;border:0;box-shadow:0 12px 30px rgba(31,79,214,.3)}
+body.dawn .tf .a{color:#3a5bb8}
+body.dawn .tf .b{background:linear-gradient(160deg,#1f4fd6,#0f2b80);color:#fff}
+body.dawn .continues{color:#0a1440}
+
+/* footer */
+body.dawn footer{background:linear-gradient(180deg,#163a9c,#0c2266);border-top:0}
+body.dawn .foot h4,body.dawn .foot nav a:hover{color:#fff}
+
+body.dawn .modal .scrim{background:rgba(12,34,102,.55)}
+body.dawn .voice .eyebrow, body.dawn .vigil .eyebrow, body.dawn .found-card .eyebrow, body.dawn .mv .vision .eyebrow, body.dawn .value-panel .eyebrow{color:#69c3ff}
+body.dawn .found-card .lede, body.dawn .vigil .lede{color:#a9dcff}
+body.dawn .monogram{color:#fff}
