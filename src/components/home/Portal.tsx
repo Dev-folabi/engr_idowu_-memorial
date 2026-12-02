@@ -27,7 +27,7 @@ export function Portal() {
         <div className="ring" aria-hidden="true" />
         <div className="arch">
           <Image
-            src="/images/standing-white-agbada.jpg"
+            src="/images/standing-white-agbada-hero.jpg"
             alt="Engr. Samuel Abiodun Idowu standing in a white agbada and fila"
             fill
             priority
