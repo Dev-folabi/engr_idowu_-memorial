@@ -39,8 +39,8 @@ export default function HomePage() {
           <div>
             <span className="eyebrow rv">Remembering a Remarkable Life</span>
             <div className="prose rv d1" style={{ marginTop: 22 }}>
-              <p className="lede" style={{ fontStyle: "normal", color: "var(--white)" }}>
-                Engineer Samuel Abiodun Idowu was a devoted family man, an accomplished engineer, a respected member of his community and a gentleman in every sense of the word.
+              <p>
+                Engr. Samuel Abiodun Idowu was a devoted family man, an accomplished engineer, a respected member of his community and a gentleman in every sense of the word.
               </p>
               <p>His life was defined by integrity, benevolence, humility and an unwavering commitment to the wellbeing of those around him. Through his wisdom, generosity and dedication to service, he left a lasting impression on the many lives he encountered.</p>
               <p>This website stands as a permanent tribute to his life, a home for cherished memories and a commitment to preserving the values he embodied.</p>

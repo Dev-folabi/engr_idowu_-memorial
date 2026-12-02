@@ -18,8 +18,8 @@ function Chars({ text, start, className }: { text: string; start: number; classN
 
 export function HeroName() {
   return (
-    <h1 className="hero-name" aria-label="Engineer Samuel Abiodun Idowu">
-      <span className="title">Engineer</span>
+    <h1 className="hero-name" aria-label="Engr. Samuel Abiodun Idowu">
+      <span className="title">Engr.</span>
       <Chars text="Samuel Abiodun" start={0} />
       <br />
       <Chars text="Idowu" start={0.7} className="split-chars glow-text" />

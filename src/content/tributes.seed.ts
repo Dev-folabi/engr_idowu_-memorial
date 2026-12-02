@@ -25,7 +25,7 @@ export const TRIBUTES_SEED: TributeSeed[] = [
 `Daddy, your love, sacrifices, guidance and values will continue to live in me. No one can ever take your place, and no amount of time will erase the memories we shared.`,
 `> I miss you more than words can ever explain. I love you, Daddy, and I will forever love you, remember you and honour your legacy.`
     ]},
-  { id:"gbenga", cat:"children", name:"Dr. Gbenga Idowu", role:"Son", title:"Tribute to Daddy, Engineer Samuel Abiodun Idowu",
+  { id:"gbenga", cat:"children", name:"Dr. Gbenga Idowu", role:"Son", title:"Tribute to Daddy, Engr. Samuel Abiodun Idowu",
     paras:[
 `Daddy, it still seems unreal that you are no longer with us! I have fond memories of you taking us to school in your Peugeot 504 and listening to various of your favourite songs.`,
 `Sadly you will be missed. I remember the trips to Iperu and staying at grandpa Idowu’s house at 33, Falolu Road. You will certainly live on in our hearts.`,
@@ -106,7 +106,7 @@ export const TRIBUTES_SEED: TributeSeed[] = [
     ]},
   { id:"ladejobi", cat:"friends", sub:"Friends & Personal Associates", name:"Pastor S. A. Ladejobi", role:"", title:"Tribute to Engr. S. A. Idowu",
     paras:[
-`I started knowing him here at Ijegun, and through our interactions, I discovered that we were indigenes of the same hometown.`,
+`I started knowing him here, and through our interactions, I discovered that we were indigenes of the same hometown.`,
 `However, in our community, he handled our electricity affairs with commitment, efficiency and maturity. On social matters, he had very vast exposure and intelligently attended to current affairs with objectivity. He had no partiality or parochial bias; he was a counsellor on personal matters.`,
 `> Rest in perfect peace, my dear brother.`
     ]},
@@ -137,6 +137,27 @@ export const TRIBUTES_SEED: TributeSeed[] = [
 `> Continue to rest peacefully in the bosom of the Lord.`
     ]},
 
+  /* ---------------- COLLEAGUES & PROFESSIONAL ASSOCIATES ---------------- */
+  { id:"faan", cat:"colleagues", name:"Dr. Emiola, Luqman Olatunbosun", role:"Director, Human Resources and Administration — for the Federal Airports Authority of Nigeria (FAAN)", title:"Tribute in Honour of Late Engr. Samuel Abiodun Idowu, MNSE",
+    paras:[
+`It is with deep sorrow and a profound sense of loss that the Human Resources Directorate of the Federal Airports Authority of Nigeria (FAAN) mourns the passing of our former colleague, late Engr. Samuel Abiodun Idowu, MNSE who passed on 30th September, 2026.`,
+`Engr. Idowu served faithfully in the Telecommunication Section, where he was known as a dedicated professional, a man of integrity, and a committed team player. He carried out his duties with diligence and humility, and earned the respect of all who worked with him.`,
+`He will be remembered as a peaceful, gentle and well-respected gentleman. A man of calm disposition, kindness and quiet excellence. He treated everyone with dignity and promoted peace and unity wherever he served.`,
+`Though he has departed, his legacy of faithful service, humility, and gentleness will live on in the FAAN family.`,
+`We extend our heartfelt condolences to his beloved daughters, family, and loved ones. May God grant them comfort and strength.`,
+`> Rest in peace, Engr. Idowu. Your labour was not in vain. You are greatly missed but not forgotten.`
+    ]},
+  { id:"colleague-telecoms", cat:"colleagues", name:"Former Colleague", role:"Colleague", title:"A very peaceful and gentle man",
+    paras:[
+`Eyea. He was of Telecommunications section. A very peaceful and gentle man to the core.`,
+`> May his soul rest in perfect peace. Aameen.`
+    ]},
+  { id:"colleague-gentleman", cat:"colleagues", name:"Former Colleague", role:"Colleague", title:"A perfect gentleman",
+    paras:[
+`May his soul rest in peace.`,
+`> He was a perfect gentle man.`
+    ]},
+
   /* ---------------- COMMUNITY: CHURCH ---------------- */
   { id:"olabisi", cat:"community", sub:"Church Associates", name:"Mrs. Olabisi", role:"Church, Becontree-Dagenham, London", title:"A true gentleman",
     paras:[
@@ -149,7 +170,7 @@ export const TRIBUTES_SEED: TributeSeed[] = [
     ]},
 
   /* ---------------- COMMUNITY: NEW-DAWN ---------------- */
-  { id:"ajasa", cat:"community", sub:"New-Dawn Community Association", name:"Engr. Ajasa ’Biodun", role:"Vice Chairman, New-Dawn CDA, Ijegun", title:"Tribute to an esteemed late Engr. Samuel Abiodun Idowu",
+  { id:"ajasa", cat:"community", sub:"New-Dawn Community Association", name:"Engr. Ajasa ’Biodun", role:"Vice Chairman, New-Dawn CDA", title:"Tribute to an esteemed late Engr. Samuel Abiodun Idowu",
     paras:[
 `Tribute is to celebrate the life of a truly remarkable man even in death.`,
 `Baba Idowu, as fondly called by me, was a man who did not seek the spotlight, yet his life illuminated the path for so many. He was a quiet force for good, a humble giant whose strength was not measured in power or wealth, but in the boundless compassion he held for his community and the quiet dignity with which he lived his life.`,
@@ -161,7 +182,7 @@ export const TRIBUTES_SEED: TributeSeed[] = [
 `Farewell, gentle soul. You have left the world a better place than you found it, and you will be forever remembered in the hearts of all whose lives you touched.`,
 `> May you rest in perfect peace, Baba Idowu.`
     ]},
-  { id:"agesin", cat:"community", sub:"New-Dawn Community Association", name:"Dr. Sola Agesin", role:"New-Dawn CDA, Ijegun", title:"Tribute for late Engr. Samuel Abiodun Idowu",
+  { id:"agesin", cat:"community", sub:"New-Dawn Community Association", name:"Dr. Sola Agesin", role:"New-Dawn CDA", title:"Tribute for late Engr. Samuel Abiodun Idowu",
     paras:[
 `How are the mighty fallen!!!`,
 `The news of the death of late Engr. Samuel Abiodun Idowu came as a shock to me when I read about it at our CDA platform.`,
@@ -172,20 +193,20 @@ export const TRIBUTES_SEED: TributeSeed[] = [
 `May the Lord God grant him eternal rest.`,
 `> Adieu.`
     ]},
-  { id:"najomo", cat:"community", sub:"New-Dawn Community Association", name:"Mr. Najomo Roland", role:"Former New-Dawn CDA Chairman, Ijegun", title:"Tribute to late Abiodun Idowu",
+  { id:"najomo", cat:"community", sub:"New-Dawn Community Association", name:"Mr. Najomo Roland", role:"Former New-Dawn CDA Chairman", title:"Tribute to late Abiodun Idowu",
     paras:[
 `The late Samuel Abiodun Idowu was a very courageous man, who does not joke with community assignment. As the chairman of the electricity committee, he was very prompt in responses concerning the community transformers.`,
 `Immediately he is informed about a NEPA outage, he ensures he clears the fault as quickly as possible. I recall a point in time when he came to my house to wake me up as early as 5:30am to inform me that he wanted to fix faults in the transformers.`,
 `He was a very receptive person, who had great respect for everyone, both old and young.`,
 `> May his soul rest in the bosom of the Lord.`
     ]},
-  { id:"opiti", cat:"community", sub:"New-Dawn Community Association", name:"Pastor Opiti E. O.", role:"New-Dawn Community CDA, Ijegun", title:"He was a Gem",
+  { id:"opiti", cat:"community", sub:"New-Dawn Community Association", name:"Pastor Opiti E. O.", role:"New-Dawn Community CDA", title:"He was a Gem",
     paras:[
 `Late Engr. Idowu was the Chairman of the New Dawn CDA Electrical Committee during the Chairmanship of Prince Jimoh Aigbe.`,
-`He assiduously worked and liaised with the then Business Manager of Ikeja Electric Ijegun to balance and segregate the then two transformers we had for our CDA, though they couldn’t finish that assignment before his tenure expired.`,
+`He assiduously worked and liaised with the then Business Manager of Ikeja Electric to balance and segregate the then two transformers we had for our CDA, though they couldn’t finish that assignment before his tenure expired.`,
 `He single-handedly went round and counted all the houses that were connected to the then two transformers allocated to our CDA, from street to street, to know how many streets and houses were attached to each transformer.`,
-`He did that to ease the problems associated with balancing the transformers and made reports to the then Business Manager, Ikeja Electric, Ijegun.`,
-`He participated actively in both the collection of money and the purchase of wooden electric poles for the CDA, and liaised with Ikeja Electric in electrical error corrections, and made many regular visits to Ikeja Electric offices at Ijegun, Okota and Ikeja as necessities arose.`,
+`He did that to ease the problems associated with balancing the transformers and made reports to the then Business Manager, Ikeja Electric.`,
+`He participated actively in both the collection of money and the purchase of wooden electric poles for the CDA, and liaised with Ikeja Electric in electrical error corrections, and made many regular visits to Ikeja Electric offices at Okota and Ikeja as necessities arose.`,
 `In fact, he was ever ready to proffer solutions of any kind in matters that affected the Community in his days.`,
 `He was a Gem we lost to death.`,
 `> May his soul rest in peace in Jesus’ name. Amen.`
@@ -222,12 +243,12 @@ export const TRIBUTES_SEED: TributeSeed[] = [
 `You came, you served, you conquered.`,
 `> Adieu, Daddy.`
     ]},
-  { id:"sobowale", cat:"community", sub:"New-Dawn Community Association", name:"Mr. Olusegun Sobowale", role:"Paxclub Street, New-Dawn CDA, Ijegun", title:"Tribute in honour of late Mr Idowu",
+  { id:"sobowale", cat:"community", sub:"New-Dawn Community Association", name:"Mr. Olusegun Sobowale", role:"Paxclub Street, New-Dawn CDA", title:"Tribute in honour of late Mr Idowu",
     paras:[
 `He is a rare being who is highly committed to serving the community he lives in.`,
 `He made us enjoy electricity supply in the community through his prompt attention to faults and rectifications to the faults. A highly responsible leader!`,
 `What matters at the end of the day is how you make people feel and the impact you have on other people’s lives.`,
-`> Legacy is not leaving something for people. It is leaving something in people. Engineer Idowu had done the same in the community.`
+`> Legacy is not leaving something for people. It is leaving something in people. Engr. Idowu had done the same in the community.`
     ]},
   { id:"olaitan", cat:"community", sub:"New-Dawn Community Association", name:"Engr. Fatai Olaitan", role:"", title:"Engr. Idowu, Rest in Peace",
     paras:[

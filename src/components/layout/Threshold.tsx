@@ -90,7 +90,7 @@ export function Threshold() {
     <div className={`threshold${gone ? " gone" : ""}`} role="dialog" aria-modal="true" aria-labelledby="th-title">
       <div>
         <div className="kicker">In loving memory of</div>
-        <h1 id="th-title">Engineer Samuel Abiodun Idowu</h1>
+        <h1 id="th-title">Engr. Samuel Abiodun Idowu</h1>
         <p>{SITE.born} – {SITE.died}</p>
         <div className={`candle-stage${lit ? " lit" : ""}`}>
           <CandleFigure />

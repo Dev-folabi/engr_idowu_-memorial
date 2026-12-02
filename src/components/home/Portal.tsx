@@ -27,11 +27,12 @@ export function Portal() {
         <div className="ring" aria-hidden="true" />
         <div className="arch">
           <Image
-            src="/images/portrait.jpg"
-            alt="Portrait of Engineer Samuel Abiodun Idowu in a sky-blue agbada and a royal-blue and red fila"
+            src="/images/white-agbada-hero.jpg"
+            alt="Portrait of Engr. Samuel Abiodun Idowu in a white agbada and a gold fila"
             fill
             priority
             sizes="(max-width: 900px) 74vw, 440px"
+            style={{ objectPosition: "40% 0%", background: "#e67829" }}
           />
         </div>
       </div>

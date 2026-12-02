@@ -25,7 +25,7 @@ export function Footer() {
         </div>
         <div className="legal">
           <span>Established in loving memory by his family.</span>
-          <span>© 2026 Estate of Engineer Samuel Abiodun Idowu. All rights reserved.</span>
+          <span>© 2026 Estate of Engr. Samuel Abiodun Idowu. All rights reserved.</span>
         </div>
       </div>
     </footer>

@@ -46,7 +46,7 @@ export default function LegacyPage() {
       <section style={{ paddingTop: 10 }}>
         <div className="narrow prose">
           <p className="lede rv" style={{ fontStyle: "normal", color: "var(--white)" }}>A legacy is not measured solely by what a person achieves during their lifetime, but by what continues to grow because they lived.</p>
-          <p className="rv d1">Engineer Samuel Abiodun Idowu believed in the importance of education, integrity, hard work and service to others.</p>
+          <p className="rv d1">Engr. Samuel Abiodun Idowu believed in the importance of education, integrity, hard work and service to others.</p>
           <p className="rv d2">Throughout his life, he demonstrated that knowledge, kindness and opportunity could make a meaningful difference in the lives of individuals, families and communities.</p>
           <p className="rv d3">In honour of his memory, we are committed to preserving these values and extending their impact beyond his lifetime.</p>
         </div>
@@ -63,7 +63,7 @@ export default function LegacyPage() {
           <div className="split" style={{ marginTop: "clamp(60px,8vw,110px)" }}>
             <div>
               <span className="eyebrow rv">Our Inspiration</span>
-              <h3 className="h-sub rv d1" style={{ fontSize: "clamp(30px,3.4vw,44px)", marginTop: 14 }}>Education was a principle that Engineer Samuel Abiodun Idowu held particularly dear.</h3>
+              <h3 className="h-sub rv d1" style={{ fontSize: "clamp(30px,3.4vw,44px)", marginTop: 14 }}>Education was a principle that Engr. Samuel Abiodun Idowu held particularly dear.</h3>
             </div>
             <div className="prose rv d2">
               <p>He understood the value of knowledge, the opportunities that education could create and the importance of equipping young people with the tools to build independent and purposeful lives.</p>

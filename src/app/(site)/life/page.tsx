@@ -10,8 +10,16 @@ import { Icon } from "@/components/ui/Icon";
 
 export const metadata: Metadata = {
   title: "Life & Memories",
-  description: "Celebrating the man, the memories and the values that defined the life of Engineer Samuel Abiodun Idowu.",
+  description: "Celebrating the man, the memories and the values that defined the life of Engr. Samuel Abiodun Idowu.",
 };
+
+/** "The Man He Was" photo stack — his suit portrait alongside family photographs. */
+const FRAMES = [
+  { src: "/images/family-portrait.jpg", alt: "Engr. Samuel Abiodun Idowu seated with his wife and children in a family portrait", pos: "50% 40%" },
+  { src: "/images/young.jpg", alt: "Engr. Samuel Abiodun Idowu as a young man, in a pinstripe suit", pos: "50% 30%" },
+  { src: "/images/family-together.jpg", alt: "Engr. Samuel Abiodun Idowu at home, surrounded by family", pos: "50% 72%" },
+  { src: "/images/family-young-children.jpg", alt: "Engr. Samuel Abiodun Idowu with his wife and young children in a framed family photograph", pos: "50% 45%" },
+];
 
 const ROLES = ["Husband", "Father", "Brother", "Uncle", "Grandfather", "Father-in-law", "Friend", "Mentor"];
 
@@ -20,7 +28,7 @@ export default function LifePage() {
     <>
       <header className="page-hero">
         <div className="wrap">
-          <div className="face rv"><Image src="/images/portrait.jpg" alt="" width={96} height={96} style={{ objectFit: "cover", objectPosition: "30% 22%" }} /></div>
+          <div className="face rv"><Image src="/images/white-agbada-face.jpg" alt="" width={96} height={96} style={{ objectFit: "cover", objectPosition: "50% 30%" }} /></div>
           <span className="eyebrow rv d1">Life &amp; Memories</span>
           <h1 className="h-display rv d1">The man, the memories <br />and the values</h1>
           <p className="lede rv d2">Celebrating the man, the memories and the values that defined his life.</p>
@@ -31,14 +39,17 @@ export default function LifePage() {
       <section aria-labelledby="man-h" style={{ paddingTop: 20 }}>
         <div className="wrap split">
           <div className="frame-stack rv">
-            <div className="f f1"><Image src="/images/portrait.jpg" alt="Engineer Samuel Abiodun Idowu" fill sizes="380px" style={{ objectFit: "cover", objectPosition: "30% 20%" }} /></div>
-            <div className="f f2"><Image src="/images/young.jpg" alt="Engineer Samuel Abiodun Idowu as a young man, in a pinstripe suit" fill sizes="300px" style={{ objectFit: "cover", objectPosition: "50% 30%" }} /></div>
+            {FRAMES.map((f, i) => (
+              <div key={f.src} className={`f f${i + 1}`}>
+                <Image src={f.src} alt={f.alt} fill sizes="(max-width: 900px) 70vw, 360px" style={{ objectFit: "cover", objectPosition: f.pos }} />
+              </div>
+            ))}
           </div>
           <div>
             <span className="eyebrow rv">Chapter one</span>
             <h2 className="h-section rv d1" id="man-h">The Man He Was</h2>
             <div className="prose rv d2">
-              <p><strong>Engineer Samuel Abiodun Idowu was a man of quiet strength, remarkable character and genuine kindness.</strong></p>
+              <p><strong>Engr. Samuel Abiodun Idowu was a man of quiet strength, remarkable character and genuine kindness.</strong></p>
               <p>
                 Affectionately known as <Bene />, a nickname derived from his benevolent nature, he carried himself with dignity and humility. His generosity extended beyond material things; he gave his time, knowledge, wisdom and encouragement freely to those around him.
               </p>
@@ -55,7 +66,7 @@ export default function LifePage() {
           <span className="eyebrow rv">Chapter two</span>
           <h2 className="h-section rv d1" id="purpose-h">A Life of Purpose</h2>
           <div className="prose rv d2" style={{ textAlign: "left" }}>
-            <p>Born on 30 October 1943, to Pa. Josiah Idowu of Iperu Remo, Engineer Samuel Abiodun Idowu’s journey was shaped by determination, curiosity and a commitment to excellence.</p>
+            <p>Born on 30 October 1943, to Pa. Josiah Idowu of Iperu Remo, Engr. Samuel Abiodun Idowu’s journey was shaped by determination, curiosity and a commitment to excellence.</p>
             <p>His pursuit of knowledge took him to the United Kingdom, where he furthered his education before continuing a distinguished career in engineering.</p>
             <p>Throughout his professional journey, he contributed his expertise to established organisations, including the Nigerian Telecommunications Authority (NTA) and Federal Airports Authority of Nigeria (FAAN).</p>
             <p>As an engineer and a member of the Nigerian Society of Engineers, he approached his work with diligence, integrity and a strong sense of responsibility.</p>

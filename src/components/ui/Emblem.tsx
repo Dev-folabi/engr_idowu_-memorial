@@ -1,11 +1,11 @@
 import Image from "next/image";
 import { useId } from "react";
 
-/** Small round portrait used in the navigation. */
+/** Small round "Lives On" memorial logo used in the navigation. */
 export function EmblemMini() {
   return (
     <span className="emblem" aria-hidden="true">
-      <Image src="/images/emblem-face.jpg" alt="" width={92} height={92} priority />
+      <Image src="/images/logo-badge.jpg" alt="" width={92} height={92} priority />
     </span>
   );
 }
@@ -14,7 +14,7 @@ export function EmblemMini() {
 export function Seal({ size = "md" }: { size?: "md" | "lg" }) {
   const uid = useId().replace(/:/g, "");
   return (
-    <svg className={`seal seal-${size}`} viewBox="0 0 200 200" role="img" aria-label="Emblem: portrait of Engineer Samuel Abiodun Idowu, 1943 to 2026">
+    <svg className={`seal seal-${size}`} viewBox="0 0 200 200" role="img" aria-label="Emblem: portrait of Engr. Samuel Abiodun Idowu, 1943 to 2026">
       <defs>
         <radialGradient id={`sg${uid}`} cx="35%" cy="30%" r="80%">
           <stop offset="0" stopColor="#2d66f0" />

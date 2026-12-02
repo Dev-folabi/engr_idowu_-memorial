@@ -5,7 +5,9 @@ export const SAYINGS: { q: string; tr?: string; by: string }[] = [
   { q:"Read your Psalms and pray. As long as you have God on your side, you will be fine.", by:"Remembered by his wife, Mrs. Agnes Abiodun Idowu" },
   { q:"Lo gbe ìwé ẹ.", tr:"Go and pick up your books.", by:"Remembered by his granddaughter, Rachel — words now passed down a third generation" },
   { q:"Let’s understand ourselves, we are one family.", by:"Remembered by the New-Dawn Community Association" },
-  { q:"Emi nikan lo ni oooo.", by:"Remembered by his daughter, Adenike Idowu" }
+  { q:"Emi nikan lo ni oooo.", by:"Remembered by his daughter, Adenike Idowu" },
+  { q:"You are all alone in this life, nobody will help you.", by:"Remembered by his daughter, Dami Idowu" },
+  { q:"You people should help each other. You have to always stick out for each other.", by:"Remembered by his daughter, Tolu Idowu" }
 ];
 
 /** A Life of Purpose — details drawn only from the content and tributes. */
@@ -16,7 +18,7 @@ export const JOURNEY: { when: string; title: string; text: string; src: string; 
   { when:"A distinguished career", title:"Engineer, MNSE", text:"He contributed his expertise to established organisations, including the Nigerian Telecommunications Authority (NTA) and the Federal Airports Authority of Nigeria (FAAN), approaching his work with diligence, integrity and a strong sense of responsibility.", src:"Life & Memories" },
   { when:"Father & husband", title:"Building a family on education", text:"The school runs in his Peugeot 504. School fees before new clothes. Evenings of politics and history. Trips to Iperu and grandpa Idowu’s house at 33, Falolu Road.", src:"As remembered by his wife and children" },
   { when:"Becontree-Dagenham, London", title:"A faithful church member", text:"A member of one of the Men’s Societies and the Evangelism Team — always punctual, never in a hurry to leave, with a special love for children.", src:"As remembered by Mrs. Olabisi" },
-  { when:"Home to Nigeria", title:"Light for New-Dawn, Ijegun", text:"1st Vice Chairman of the New-Dawn Community Association and Chairman of its Electricity Committee — counting houses street by street, fixing faults at dawn, so that a community could have light.", src:"As remembered by the New-Dawn Community Association" },
+  { when:"Home to Nigeria", title:"Light for New-Dawn", text:"1st Vice Chairman of the New-Dawn Community Association and Chairman of its Electricity Committee — counting houses street by street, fixing faults at dawn, so that a community could have light.", src:"As remembered by the New-Dawn Community Association" },
   { when:"30 September 2026", title:"Called home to rest", text:"He completed his assignment on earth. His earthly journey has ended — his legacy continues.", src:"Forever loved · Forever remembered", last:true }
 ];
 
@@ -50,14 +52,14 @@ export const THINGS: { icon: IconName; label: string; title: string; text: strin
   { icon:"people",label:"Brotherhood", title:"Counsel and jokes", text:"Valuable counsel about life, business and marriage… and the jokes we do share together anytime we meet.", by:"Engr. Runsewe Olalekan Joseph" }
 ];
 
-/** Moments in Time. To replace a placeholder: put the photo in /public/images and set `src`, remove `placeholder`. */
-export const MOMENTS: { src: string; chapter: string; cap: string; pos?: string; filter?: string; placeholder?: boolean }[] = [
-  { src: "/images/portrait.jpg", chapter: "Portrait", cap: "Engr. Samuel Abiodun Idowu, MNSE", pos: "30% 20%" },
+/** Moments in Time. To replace a placeholder: put the photo in /public/images and set `src`, remove `placeholder`.
+ *  Set `whole: true` for wide group photos so nobody is cropped out of the tall card. */
+export const MOMENTS: { src: string; chapter: string; cap: string; pos?: string; filter?: string; placeholder?: boolean; whole?: boolean }[] = [
+  { src: "/images/portrait-fila.jpg", chapter: "Portrait", cap: "Engr. Samuel Abiodun Idowu, MNSE", pos: "50% 25%" },
   { src: "/images/young.jpg", chapter: "Younger days", cap: "A young man of quiet strength", pos: "50% 30%" },
   { src: "/images/bench.jpg", chapter: "Studies · United Kingdom", cap: "A quiet moment in the park", pos: "55% 40%" },
   { src: "/images/desk.jpg", chapter: "Career · Engineering", cap: "At work, with diligence and integrity", pos: "40% 30%" },
-  { src: "/images/portrait.jpg", chapter: "Family", cap: "Photograph to be added", pos: "30% 15%", placeholder: true },
-  { src: "/images/portrait.jpg", chapter: "Faith · Church", cap: "Photograph to be added", pos: "35% 40%", filter: "grayscale(.6)", placeholder: true },
-  { src: "/images/portrait.jpg", chapter: "Community · New-Dawn, Ijegun", cap: "Photograph to be added", pos: "40% 30%", filter: "saturate(.7) contrast(1.05)", placeholder: true },
-  { src: "/images/portrait.jpg", chapter: "Grandfather", cap: "Photograph to be added", pos: "30% 22%", filter: "grayscale(1) sepia(.2)", placeholder: true },
+  { src: "/images/family-together.jpg", chapter: "Family", cap: "At home, surrounded by family", whole: true },
+  { src: "/images/family-portrait.jpg", chapter: "Family", cap: "A family portrait", whole: true },
+  { src: "/images/new-dawn-community.jpg", chapter: "Community · New-Dawn", cap: "With members of the New-Dawn community", whole: true },
 ];

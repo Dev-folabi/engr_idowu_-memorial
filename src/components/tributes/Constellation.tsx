@@ -38,7 +38,7 @@ export function Constellation({ tributes, onOpen }: { tributes: PublicTribute[];
             ))}
           </svg>
         )}
-        <div className="core"><Image src="/images/emblem-face.jpg" alt="Engineer Samuel Abiodun Idowu" width={84} height={84} /></div>
+        <div className="core"><Image src="/images/suit-face.jpg" alt="Engr. Samuel Abiodun Idowu" width={84} height={84} style={{ objectPosition: "50% 40%" }} /></div>
         {pts.map((p, i) => (
           <button
             key={p.t.id}

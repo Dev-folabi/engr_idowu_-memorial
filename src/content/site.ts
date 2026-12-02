@@ -1,5 +1,5 @@
 export const SITE = {
-  name: "Engineer Samuel Abiodun Idowu, MNSE",
+  name: "Engr. Samuel Abiodun Idowu, MNSE",
   shortName: "Engr. S. A. Idowu",
   born: "30 October 1943",
   died: "30 September 2026",

@@ -67,13 +67,16 @@ export function MomentsStrip() {
             onClick={() => drag.current.moved <= 6 && setOpen(i)}
           >
             <span className="ph">
+              {mo.whole && (
+                <Image src={mo.src} alt="" aria-hidden fill sizes="320px" draggable={false} className="ph-backdrop" style={{ objectFit: "cover" }} />
+              )}
               <Image
                 src={mo.src}
                 alt={`${mo.chapter} — ${mo.cap}`}
                 fill
                 sizes="320px"
                 draggable={false}
-                style={{ objectFit: "cover", objectPosition: mo.pos ?? "50% 50%", filter: mo.filter }}
+                style={{ objectFit: mo.whole ? "contain" : "cover", objectPosition: mo.pos ?? "50% 50%", filter: mo.filter }}
               />
             </span>
             <span className="cap"><small>{mo.chapter}</small>{mo.cap}</span>
@@ -89,8 +92,8 @@ export function MomentsStrip() {
         {m && (
           <>
             <button className="lb-nav lb-prev" aria-label="Previous photograph" onClick={() => show(open! - 1)}><Icon name="left" /></button>
-            <div style={{ position: "relative", width: "100%", height: "min(72vh, 720px)", background: "#f1f6ff" }}>
-              <Image src={m.src} alt={m.chapter} fill sizes="900px" style={{ objectFit: "contain", filter: m.filter }} />
+            <div className="lb-photo">
+              <Image key={m.src} src={m.src} alt={`${m.chapter} — ${m.cap}`} width={0} height={0} sizes="(max-width: 1000px) 100vw, 1000px" loading="eager" style={{ filter: m.filter }} />
             </div>
             <button className="lb-nav lb-next" aria-label="Next photograph" onClick={() => show(open! + 1)}><Icon name="right" /></button>
             <div className="lb-cap"><small>{m.chapter} · {open! + 1} / {MOMENTS.length}</small>{m.cap}</div>

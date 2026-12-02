@@ -1,4 +1,4 @@
-# In Loving Memory — Engineer Samuel Abiodun Idowu, MNSE
+# In Loving Memory — Engr. Samuel Abiodun Idowu, MNSE
 
 The memorial website for Engr. Samuel Abiodun Idowu (30 October 1943 – 30 September 2026), built as a full-stack **Next.js 16** app with **MongoDB**.
 

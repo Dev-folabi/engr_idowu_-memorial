@@ -57,11 +57,11 @@ test("photo uploads are identified by their bytes, not their name", async () => 
   assert.equal(sniffImageType(Buffer.from("<svg onload=alert(1)>")), null);
 });
 
-test("seed data: 23 tributes, unique ids, every chapter valid", async () => {
+test("seed data: 26 tributes, unique ids, every chapter valid", async () => {
   const { TRIBUTES_SEED } = await import("../src/content/tributes.seed");
   const { CATEGORY_IDS } = await import("../src/content/types");
-  assert.equal(TRIBUTES_SEED.length, 23);
-  assert.equal(new Set(TRIBUTES_SEED.map((t) => t.id)).size, 23);
+  assert.equal(TRIBUTES_SEED.length, 26);
+  assert.equal(new Set(TRIBUTES_SEED.map((t) => t.id)).size, 26);
   for (const t of TRIBUTES_SEED) {
     assert.ok(CATEGORY_IDS.includes(t.cat), t.id);
     assert.ok(t.paras.length > 0, t.id);

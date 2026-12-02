@@ -8,7 +8,7 @@ import { SITE } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Tributes",
-  description: "Remembered with love. Honoured with gratitude. Tributes to Engineer Samuel Abiodun Idowu from family, friends and community.",
+  description: "Remembered with love. Honoured with gratitude. Tributes to Engr. Samuel Abiodun Idowu from family, friends and community.",
 };
 
 const RELATIONS = ["A husband", "a father", "a brother", "a grandfather", "a friend", "a colleague", "a mentor", "a respected member of his community"];
@@ -32,7 +32,7 @@ export default async function TributesPage() {
           <div className="trib-intro">
             <div className="prose rv">
               <p className="lede" style={{ fontStyle: "normal", color: "var(--white)" }}>A person’s legacy is often best understood through the lives they touched.</p>
-              <p>Engineer Samuel Abiodun Idowu meant different things to different people.</p>
+              <p>Engr. Samuel Abiodun Idowu meant different things to different people.</p>
               <div className="relations reveal-group">
                 {RELATIONS.map((r, i) => <span key={r} style={{ transitionDelay: `${i * 0.12}s` }}>{r}</span>)}
               </div>
@@ -52,7 +52,7 @@ export default async function TributesPage() {
         <div className="wrap share-grid">
           <div>
             <span className="eyebrow rv">Share a Tribute</span>
-            <h2 className="h-section rv d1" id="share-h">Did you have the privilege of knowing Engineer Samuel Abiodun Idowu?</h2>
+            <h2 className="h-section rv d1" id="share-h">Did you have the privilege of knowing Engr. Samuel Abiodun Idowu?</h2>
             <div className="prose rv d2">
               <p>Whether through family, friendship, professional life or community, we welcome you to share a cherished memory, a personal reflection or a few words about the impact he had on your life.</p>
               <p>Your words will help us preserve his memory and celebrate the many ways in which his life touched others.</p>
