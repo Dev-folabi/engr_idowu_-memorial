@@ -49,9 +49,9 @@ export const THINGS: { icon: IconName; label: string; title: string; text: strin
   { icon:"ring",  label:"A wedding", title:"Happy moments", text:"I am grateful for the happy moments you gave me during my wedding ceremony.", by:"Oluwabusayomi Abolarin (née Idowu)" },
   { icon:"heart", label:"A name", title:"“Daddy Tolu”", text:"Daddy Tolu (as we always called him). A well principled man. Firm, yet kind.", by:"Pastor & Mrs Adebajo" },
   { icon:"people",label:"Brotherhood", title:"Counsel and jokes", text:"Valuable counsel about life, business and marriage… and the jokes we do share together anytime we meet.", by:"Engr. Runsewe Olalekan Joseph" },
-  { icon:"cap",   label:"Education", title:"My upbringing, my future", text:"You were a man who cherished education and understood its importance. A loving, caring father who never joked with my upbringing, my future or my well-being.", by:"Adenike Idowu" },
-  { icon:"compass",label:"Safe space", title:"Culture, science & philosophy", text:"You were my listening ear when life was a bit chaotic, my moral compass when I needed guidance. You taught me so much about culture, science and philosophy.", by:"Tolu Idowu" },
-  { icon:"family",label:"Sacrifice", title:"His own comfort aside", text:"You ensured your family had a better future by making so many sacrifices, sometimes putting your own comfort and needs aside to make us grow and have better opportunities in life.", by:"Gbolahan Idowu" }
+  { icon:"cap",   label:"Education", title:"My upbringing, my future", text:"A loving, caring father who never joked with my upbringing, my future or my well-being.", by:"Adenike Idowu" },
+  { icon:"compass",label:"Safe space", title:"A listening ear", text:"You were my listening ear when life was a bit chaotic, my moral compass when I needed guidance.", by:"Tolu Idowu" },
+  { icon:"family",label:"Sacrifice", title:"His own comfort aside", text:"Sometimes putting your own comfort and needs aside to make us grow and have better opportunities in life.", by:"Gbolahan Idowu" }
 ];
 
 /** Moments in Time. To replace a placeholder: put the photo in /public/images and set `src`, remove `placeholder`.

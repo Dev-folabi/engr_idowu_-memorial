@@ -425,7 +425,7 @@ section{position:relative;padding:clamp(80px,11vw,150px) 0}
 .thing .fc svg{width:48px;height:48px;color:var(--sky-2)}
 .thing .fc h5{font-family:var(--serif);font-weight:600;font-size:24px;line-height:1.15;margin:0;color:#fff}
 .thing .fc small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--sky);opacity:.8}
-.thing .bc{transform:rotateY(180deg);background:linear-gradient(160deg,#fff,#dcefff);color:var(--ink);justify-content:center}
+.thing .bc{transform:rotateY(180deg);background:linear-gradient(160deg,#fff,#dcefff);color:var(--ink);justify-content:center;justify-content:safe center;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
 .thing .bc p{margin:0;font-family:var(--serif);font-size:18.5px;line-height:1.4;font-style:italic}
 .thing .bc span{margin-top:14px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--royal);font-weight:700}
 
