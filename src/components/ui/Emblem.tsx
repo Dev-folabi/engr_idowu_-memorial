@@ -33,7 +33,7 @@ export function Seal({ size = "md" }: { size?: "md" | "lg" }) {
         </textPath>
       </text>
       <circle cx="100" cy="100" r="68" fill="#ffffff" />
-      <image href="/images/emblem-face.jpg" clipPath={`url(#sc${uid})`} x="36" y="36" width="128" height="128" preserveAspectRatio="xMidYMid slice" />
+      <image href="/images/seal-face.jpg" clipPath={`url(#sc${uid})`} x="36" y="36" width="128" height="128" preserveAspectRatio="xMidYMid slice" />
       <circle cx="100" cy="100" r="68" fill="none" stroke="#ffffff" strokeWidth="3" />
       <circle cx="100" cy="100" r="71" fill="none" stroke="#69c3ff" strokeWidth="1.2" />
     </svg>

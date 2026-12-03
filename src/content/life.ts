@@ -6,7 +6,6 @@ export const SAYINGS: { q: string; tr?: string; by: string }[] = [
   { q:"Lo gbe ìwé ẹ.", tr:"Go and pick up your books.", by:"Remembered by his granddaughter, Rachel — words now passed down a third generation" },
   { q:"Let’s understand ourselves, we are one family.", by:"Remembered by the New-Dawn Community Association" },
   { q:"Emi nikan lo ni oooo.", by:"Remembered by his daughter, Adenike Idowu" },
-  { q:"You are all alone in this life, nobody will help you.", by:"Remembered by his daughter, Dami Idowu" },
   { q:"You people should help each other. You have to always stick out for each other.", by:"Remembered by his daughter, Tolu Idowu" }
 ];
 
@@ -49,7 +48,10 @@ export const THINGS: { icon: IconName; label: string; title: string; text: strin
   { icon:"bolt",  label:"Before dawn", title:"5:30am, at the transformer", text:"He came to my house to wake me up as early as 5:30am to inform me that he wanted to fix faults in the transformers.", by:"Mr. Najomo Roland" },
   { icon:"ring",  label:"A wedding", title:"Happy moments", text:"I am grateful for the happy moments you gave me during my wedding ceremony.", by:"Oluwabusayomi Abolarin (née Idowu)" },
   { icon:"heart", label:"A name", title:"“Daddy Tolu”", text:"Daddy Tolu (as we always called him). A well principled man. Firm, yet kind.", by:"Pastor & Mrs Adebajo" },
-  { icon:"people",label:"Brotherhood", title:"Counsel and jokes", text:"Valuable counsel about life, business and marriage… and the jokes we do share together anytime we meet.", by:"Engr. Runsewe Olalekan Joseph" }
+  { icon:"people",label:"Brotherhood", title:"Counsel and jokes", text:"Valuable counsel about life, business and marriage… and the jokes we do share together anytime we meet.", by:"Engr. Runsewe Olalekan Joseph" },
+  { icon:"cap",   label:"Education", title:"My upbringing, my future", text:"You were a man who cherished education and understood its importance. A loving, caring father who never joked with my upbringing, my future or my well-being.", by:"Adenike Idowu" },
+  { icon:"compass",label:"Safe space", title:"Culture, science & philosophy", text:"You were my listening ear when life was a bit chaotic, my moral compass when I needed guidance. You taught me so much about culture, science and philosophy.", by:"Tolu Idowu" },
+  { icon:"family",label:"Sacrifice", title:"His own comfort aside", text:"You ensured your family had a better future by making so many sacrifices, sometimes putting your own comfort and needs aside to make us grow and have better opportunities in life.", by:"Gbolahan Idowu" }
 ];
 
 /** Moments in Time. To replace a placeholder: put the photo in /public/images and set `src`, remove `placeholder`.
@@ -59,6 +61,7 @@ export const MOMENTS: { src: string; chapter: string; cap: string; pos?: string;
   { src: "/images/young.jpg", chapter: "Younger days", cap: "A young man of quiet strength", pos: "50% 30%" },
   { src: "/images/bench.jpg", chapter: "Studies · United Kingdom", cap: "A quiet moment in the park", pos: "55% 40%" },
   { src: "/images/desk.jpg", chapter: "Career · Engineering", cap: "At work, with diligence and integrity", pos: "40% 30%" },
+  { src: "/images/cream-shirt-walking.jpg", chapter: "Out and about", cap: "Walking with companions", pos: "60% 30%" },
   { src: "/images/family-together.jpg", chapter: "Family", cap: "At home, surrounded by family", whole: true },
   { src: "/images/family-portrait.jpg", chapter: "Family", cap: "A family portrait", whole: true },
   { src: "/images/new-dawn-community.jpg", chapter: "Community · New-Dawn", cap: "With members of the New-Dawn community", whole: true },

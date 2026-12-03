@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `In Loving Memory · ${SITE.name}`,
     description: `${SITE.tagline} ${SITE.born} – ${SITE.died}.`,
-    images: [{ url: "/images/logo.png", width: 1000, height: 1000 }],
+    images: [{ url: "/images/share-logo.jpg", width: 1200, height: 1200, alt: `${SITE.name} — Lives On, 1943 – 2026` }],
     type: "website",
   },
 };
